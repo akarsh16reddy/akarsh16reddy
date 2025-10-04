@@ -1,0 +1,4 @@
+⭐ Highlights ⭐
+- Security Research – OpenEMR (Published CVE-2025-32794)
+  Discovered, reported, and raised a code fix for a critical stored XSS vulnerability in OpenEMR’s patient workflow, preventing arbitrary JavaScript execution by authenticated users; formally published the GitHub Security Advisory and CVE in NVD. [https://github.com/openemr/openemr/security/advisories/GHSA-3c27-2m7h-f7rx](https://github.com/openemr/openemr/security/advisories/GHSA-3c27-2m7h-f7rx)
+  
